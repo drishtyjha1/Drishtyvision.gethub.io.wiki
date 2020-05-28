@@ -9,15 +9,14 @@ Create a new Android application project with an application name: “Calculator
 Step 2:
 By default, Android uses a green Android robot icon. In this project, we are going to use a custom application icon. Therefore, delete the default ic_launcher icon set from the “mipmap” folder.
 
-![<img src="Simple Calculator in Android 1.jpg">](Simple Calculator in Android 1.jpg)
+![[<img src ="https://2.bp.blogspot.com/-nS7KHRsBthE/VPRwZvflriI/AAAAAAAACJA/afGOXBVJis0/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B1.png">]](https://2.bp.blogspot.com/-nS7KHRsBthE/VPRwZvflriI/AAAAAAAACJA/afGOXBVJis0/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B1.png)
 
 Step 3:
 Get any PNG image file for the application icon. (It is recommended to have a minimum size 256x256 pixels). This icon is used to display in the Google Play as well as in the applications menu of Android devices.
 
 Step 4:
 Right click on the “mipmap” folder and select New → Image Asset
-![![<img src="Simple Calculator in Android 2.jpg">]]((Simple Calculator in Android 2.jpg))
-
+![<img src ="https://1.bp.blogspot.com/-CqNd6EjqXXg/VPRw44eMUII/AAAAAAAACJI/ekLeapdokuY/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B2.png">](https://1.bp.blogspot.com/-CqNd6EjqXXg/VPRw44eMUII/AAAAAAAACJI/ekLeapdokuY/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B2.png)
 
 Step 5:
 Browse and select your icon as the image file and click on Next → Finish buttons. (Make sure that the resource name is: ic_launcher)
@@ -136,12 +135,12 @@ Copy
 Copy
 Step 7:
 Right click on the “drawable” folder and select New → Drawable resource file.
-
+![<img src ="https://3.bp.blogspot.com/-jVJppOgokwk/VPRxS3tnTnI/AAAAAAAACJY/wVd5L0Lis44/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B5.png">](https://3.bp.blogspot.com/-jVJppOgokwk/VPRxS3tnTnI/AAAAAAAACJY/wVd5L0Lis44/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B5.png)
 
 
 Step 8:
 Create a drawable file with a name button.
-
+![[<img src ="https://1.bp.blogspot.com/-1aB3w0b2JtI/VPRxgzx3ZkI/AAAAAAAACJg/jcrX146cREM/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B6.png">]](https://1.bp.blogspot.com/-1aB3w0b2JtI/VPRxgzx3ZkI/AAAAAAAACJg/jcrX146cREM/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B6.png)
 
 
 Step 9:
@@ -184,7 +183,7 @@ dependencies {
 Copy
 Once you save the file, Android Studio will ask to sync the project. Allow it to sync by clicking on the link appeared on the top left corner. (You need an active Internet connection to download the libraries by Gradle)
 
-
+![[<img src ="https://3.bp.blogspot.com/-MelAf8bGuHQ/VPRxrVUidTI/AAAAAAAACJo/uS-zv4rFb-k/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B7.png">]](https://3.bp.blogspot.com/-MelAf8bGuHQ/VPRxrVUidTI/AAAAAAAACJo/uS-zv4rFb-k/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B7.png)
 
 Step 12:
 Modify the MainActivity.java as provided below. Complete description of the code is provided in comments.
@@ -337,7 +336,7 @@ Copy
 Step 13:
 Save all the changes and run the application.
 
-![<img src="Simple Calculator in Android 8.jpg">](Simple Calculator in Android 8.jpg)
+![[<img src ="https://2.bp.blogspot.com/-IdjnUIBFtj8/VPRx2HiceSI/AAAAAAAACJw/YGbdAP6bEbc/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B8.png">]](https://2.bp.blogspot.com/-IdjnUIBFtj8/VPRx2HiceSI/AAAAAAAACJw/YGbdAP6bEbc/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B8.png)
 
 Note:
 Purpose of this tutorial and the project is not developing a perfect Calculator but providing a basic knowledge to develop a simple application in Android. The application has not been tested completely, so if there are any bugs, please comment below and I will try my best to fix them as soon as possible.
