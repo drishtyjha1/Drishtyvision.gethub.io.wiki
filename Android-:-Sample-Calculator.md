@@ -340,4 +340,3 @@ Save all the changes and run the application.
 
 Note:
 Purpose of this tutorial and the project is not developing a perfect Calculator but providing a basic knowledge to develop a simple application in Android. The application has not been tested completely, so if there are any bugs, please comment below and I will try my best to fix them as soon as possible.
-![[<img src ="https://2.bp.blogspot.com/-nS7KHRsBthE/VPRwZvflriI/AAAAAAAACJA/afGOXBVJis0/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B1.png">]](https://2.bp.blogspot.com/-nS7KHRsBthE/VPRwZvflriI/AAAAAAAACJA/afGOXBVJis0/s1600/Simple%2BCalculator%2Bin%2BAndroid%2B1.png)
